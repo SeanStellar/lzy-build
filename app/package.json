@@ -1,0 +1,64 @@
+{
+  "name": "lanzouyun-disk",
+  "version": "4.0.0",
+  "private": true,
+  "main": "build/main/index.js",
+  "description": "蓝奏云网盘客户端",
+  "author": {
+    "name": "chenhb23",
+    "url": "https://github.com/chenhb23"
+  },
+  "scripts": {
+    "start": "electron .",
+    "debug": "electron --inspect-brk=8889 .",
+    "build": "electron-builder -w"
+  },
+  "keywords": [],
+  "license": "ISC",
+  "dependencies": {
+    "@electron/remote": "^2.1.2",
+    "electron-is": "^3.0.0",
+    "electron-updater": "^6.1.8"
+  },
+  "devDependencies": {
+    "electron": "^24.8.8",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "productName": "蓝奏云盘",
+    "copyright": "更多内容到 https://github.com/chenhb23/lanzouyun-disk",
+    "appId": "org.chenhb23.lanzou",
+    "asar": true,
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "chenhb23",
+        "repo": "lanzouyun-disk"
+      }
+    ],
+    "files": [
+      "build"
+    ],
+    "extends": null,
+    "mac": {
+      "target": {
+        "target": "dmg",
+        "arch": [
+          "x64",
+          "arm64"
+        ]
+      }
+    },
+    "win": {
+      "icon": "icon.ico",
+      "target": [
+        "nsis",
+        "zip"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  }
+}

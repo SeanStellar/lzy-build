@@ -1,0 +1,15 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "outDir": "app/build/main",
+    "noEmit": false,
+    "module": "CommonJS",
+    "lib": [
+      "es2015"
+    ]
+  },
+  "include": [
+    "./src/main",
+    "./src/types"
+  ]
+}

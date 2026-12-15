@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "noImplicitAny": false,
+    "strictNullChecks": false,
+    "experimentalDecorators": true,
+    "resolveJsonModule": true,
+    "baseUrl": "./",
+    "outDir": "./build",
+    "module": "CommonJS"
+    //    "paths": {
+//      "@/*": ["./src/*"]
+//    }
+  }
+}
